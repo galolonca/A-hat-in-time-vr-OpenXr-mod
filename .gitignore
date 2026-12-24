@@ -1,0 +1,14 @@
+# Build & packaging outputs
+build/
+dist/
+out/
+
+# IDE & compiler artifacts
+.vs/
+*.user
+*.log
+*.pdb
+*.exp
+*.lib
+*.obj
+CMakeUserPresets.json
